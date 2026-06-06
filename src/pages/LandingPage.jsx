@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { motion, useInView } from 'framer-motion'
+import {motion, useInView, AnimatePresence} from 'framer-motion'
 import { Link, useNavigate } from 'react-router-dom'
 import {
   MapPin, Zap, Globe, Shield, Star, ChevronDown, ArrowRight,
